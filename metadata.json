@@ -1,0 +1,5 @@
+{
+  "name": "Pano Player 720°",
+  "description": "A high-performance 720° panoramic image viewer using Three.js and React. Features local file import and AI-powered scene analysis via Gemini Vision.",
+  "requestFramePermissions": []
+}
