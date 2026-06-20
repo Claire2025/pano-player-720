@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 趣味桌面 · 分区文件管理 🗂️✨
 
-# Run and deploy your AI Studio app
+把桌面划分成多个彩色区域，按文件类型把文件自动归类到不同分区，并且随时可以调整 —— 让整理文件变得有趣一点。
 
-This contains everything you need to run your app locally.
+## 功能特性
 
-View your app in AI Studio: https://ai.studio/apps/drive/1LGq_urTsFZDiGEkH9rhjp91yO6guklQy
+- **彩色分区**：默认按 图片 / 文档 / 视频 / 音乐 / 代码 / 压缩包 划分，每个区域有专属 emoji 和糖果主题色。
+- **自动归类**：拖入或上传文件时，按后缀名自动飞进对应分区；点「一键归类」可整体重排。
+- **随时调整**：
+  - 分区可**拖动**位置、拖右下角**缩放**大小。
+  - 点编辑按钮可改**名称 / 接收类型 / 主题色**。
+  - 文件可在分区之间、以及底部「未归类」托盘之间自由**拖拽**。
+- **多种导入方式**：从系统**拖文件**进来、点工具栏「添加文件」选择，或点「示例」一键撒入演示文件。
+- **本地保存**：分区布局与文件清单自动存入浏览器 `localStorage`，刷新不丢失。
+- **趣味化设计**：渐变星空背景、漂浮装饰、文件弹入动画、毛玻璃工具栏。
 
-## Run Locally
+> 说明：这是一个运行在浏览器中的「虚拟桌面整理器」，文件以名称/类型的形式被组织归类（图片会生成本地预览）。
 
-**Prerequisites:**  Node.js
+## 本地运行
 
+**前置要求：** Node.js
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. 安装依赖：`npm install`
+2. 启动：`npm run dev`
+3. 浏览器打开终端提示的地址（默认 http://localhost:3000）
+
+## 技术栈
+
+React 19 + Vite + TypeScript + Tailwind（CDN）+ lucide-react 图标。

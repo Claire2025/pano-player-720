@@ -1,5 +1,5 @@
 {
-  "name": "Pano Player 720°",
-  "description": "A high-performance 720° panoramic image viewer using Three.js and React. Features local file import and AI-powered scene analysis via Gemini Vision.",
+  "name": "趣味桌面 · 分区文件管理",
+  "description": "一个把桌面划分成多个彩色区域、按文件类型自动归类的趣味桌面整理工具。支持拖拽导入、文件在分区间自由拖动、分区可移动/缩放/改名/换色，所有布局自动保存在本地。",
   "requestFramePermissions": []
 }
